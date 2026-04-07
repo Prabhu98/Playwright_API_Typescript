@@ -51,7 +51,7 @@ test('Get Request for articles', async ({ request }) => {
     console.log(articlesResponseJSON);
     expect(articles_response.status()).toBe(200);
     expect(articlesResponseJSON.articles.length).toBe(10);
-     expect(articlesResponseJSON.articles.length).toBeLessThanOrEqual(10);
+    expect(articlesResponseJSON.articles.length).toBeLessThanOrEqual(10);
 
      console.log(articlesResponseJSON.articles[0].title);
 

@@ -1,0 +1,8 @@
+{
+  "article": {
+    "title": "Test Playwright4",
+    "description": "Automating API end point using playwright with Typescripts",
+    "body": "Test body",
+    "tagList": []
+  }
+}

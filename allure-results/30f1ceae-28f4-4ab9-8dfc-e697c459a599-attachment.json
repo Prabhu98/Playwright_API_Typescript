@@ -1,0 +1,19 @@
+{
+  "article": {
+    "slug": "Test-Playwright4-51362",
+    "title": "Test Playwright4",
+    "description": "Automating API end point using playwright with Typescripts",
+    "body": "Test body",
+    "tagList": [],
+    "createdAt": "2026-04-07T16:26:51.000Z",
+    "updatedAt": "2026-04-07T16:26:51.000Z",
+    "favorited": false,
+    "favoritesCount": 0,
+    "author": {
+      "username": "prapiuser01",
+      "bio": null,
+      "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+      "following": false
+    }
+  }
+}

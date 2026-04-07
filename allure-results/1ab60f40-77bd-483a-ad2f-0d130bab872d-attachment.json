@@ -1,0 +1,9 @@
+{
+  "user": {
+    "email": "prapiuser01@test.com",
+    "username": "prapiuser01",
+    "bio": null,
+    "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjo1MTM2Mn0sImlhdCI6MTc3NTU3OTIwOSwiZXhwIjoxNzgwNzYzMjA5fQ.JUrCEDoVSkU5Wz4qLljGMqx_C3oo4ALiPXQBkC4JLAk"
+  }
+}
